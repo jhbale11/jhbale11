@@ -1,4 +1,4 @@
-<img align="right" src="assets/profile-sketch.png" alt="Pencil-and-watercolor portrait of Junghwan Kim" width="150" />
+<img align="right" src="assets/readme-coding.png" alt="Junghwan Kim in a black T-shirt, facing left and coding on a MacBook" width="200" />
 
 # Junghwan Kim · 김정환
 
